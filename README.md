@@ -1,9 +1,13 @@
 # Sistem Manajemen Jadwal Latihan Karate
 
 **Nama:** Assya Nurhasanah  
-**NIM:** 2401047
-**Kelas:** [5A MKB]  
+**NIM:** 2401047  
+**Kelas:** 5A MKB  
 **Mata Kuliah:** Algoritma dan Pemrograman C
+
+## Video Presentasi
+
+- **Link Video Presentasi (< 3 Menit):** [Tonton Video Presentasi](https://drive.google.com/file/d/1He3j4hyyWH0EiptRsddL_bQsGka25HQ-/view?usp=sharing)
 
 ## Deskripsi Masalah dan Solusi
 
@@ -36,4 +40,3 @@ Seluruh kode sumber berada di `src/main.c`:
 - **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -o jadwal
-  ```
