@@ -7,7 +7,7 @@
 
 ## Video Presentasi
 
-- **Link Video Presentasi (< 3 Menit):** [Tonton Video Presentasi](https://drive.google.com/file/d/1He3j4hyyWH0EiptRsddL_bQsGka25HQ-/view?usp=sharing)
+- **Link Video Presentasi:** [Tonton Video Presentasi](https://drive.google.com/file/d/1He3j4hyyWH0EiptRsddL_bQsGka25HQ-/view?usp=sharing)
 
 ## Deskripsi Masalah dan Solusi
 
