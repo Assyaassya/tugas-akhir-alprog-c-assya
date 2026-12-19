@@ -2,7 +2,7 @@
 
 ## Sistem Manajemen Jadwal Latihan Karate
 
-Pengujian dilakukan dengan mengompilasi `src/main.c` menggunakan GCC (`gcc src/main.c -o jadwal`) dan menjalankan program melalui terminal dengan 5 data awal (`Alesandy`, `Zaidan`, `Risenja`, `Rishaka`) serta skenario pengujian khusus:
+Pengujian dilakukan dengan mengompilasi `src/main.c` menggunakan GCC (`gcc src/main.c -o jadwal`) dan menjalankan program melalui terminal dengan data awal (`Alesandy`, `Zaidan`, `Risenja`, `Rishaka`) serta skenario pengujian khusus:
 
 | No. | Skenario / Input                                                                                                                                                                            | Hasil Diharapkan                                                                                                              | Hasil Aktual                                                                                                                       |    Status    | Catatan                                               |
 | --: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------- | :----------: | :---------------------------------------------------- |
