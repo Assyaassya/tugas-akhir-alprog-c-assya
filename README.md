@@ -37,7 +37,7 @@ Seluruh kode sumber berada di `src/main.c`:
 
 ## Cara Kompilasi dan Menjalankan Program
 
-- **Lingkungan / Compiler:** GCC (MinGW / Windows Terminal / Linux)
+- **Compiler:** GCC (MinGW / Windows Terminal)
 - **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -o jadwal
