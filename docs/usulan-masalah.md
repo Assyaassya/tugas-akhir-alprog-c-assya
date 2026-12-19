@@ -24,4 +24,4 @@ Data murid disimpan dalam `struct Murid` (atribut: `nama`, `aktif`) dan data per
 
 ### 5. Batasan
 
-Program berjalan melalui terminal (CLI) untuk pencatatan latihan _private_ sederhana dengan kapasitas maksimal 25 _kohai_ dan 25 sesi. Program tidak mencakup pengingat otomatis, integrasi WhatsApp, akun pengguna, sinkronisasi daring, maupun pengelolaan pembayaran. Seluruh data awal yang digunakan merupakan data simulasi.
+Program berjalan melalui terminal (CLI) untuk pencatatan latihan _private_ sederhana dengan kapasitas maksimal 25 _kohai_ dan 25 sesi, Program tidak mencakup pengingat otomatis.
