@@ -21,6 +21,7 @@ Program terminal (CLI) berbasis bahasa C ini membantu pelatih mengelola jadwal l
 - Kapasitas penyimpanan maksimum adalah _25 data murid_ dan _25 data sesi latihan_.
 - Pengarsipan murid bersifat permanen (satu arah) dan pencocokan nama bersifat _case-sensitive_ (`strcmp`).
 - Tidak mencakup pengingat otomatis, integrasi WhatsApp, maupun pengelolaan pembayaran.
+- Nomor sesi bersifat tetap mengikuti urutan input data saat ditambahkan namun setelah pengurutan berdasarkan tanggal (`urutkanJadwal()`), urutan tampilan mengikuti tanggal kronologis sehingga nomor sesi tidak dihitung ulang secara otomatis.
 
 ## Daftar Fitur & Pemetaan Konsep Pemrograman C
 
